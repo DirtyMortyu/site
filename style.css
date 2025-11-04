@@ -56,7 +56,7 @@ body {
   opacity: 0.9;
 }
 
-/* Hero Section (Updated) */
+/*Hero Section*/
 .hero {
   display: flex;
   justify-content: space-between;
@@ -200,7 +200,7 @@ body {
 }
 
 .gallery-item {
-  position: relative; /* обязательно для ::after */
+  position: relative; 
   border-radius: 15px;
   overflow: hidden;
 }
@@ -213,7 +213,7 @@ body {
   transition: transform 0.3s ease;
 }
 
-/* цветное наложение */
+
 .gallery-item::after {
   content: '';
   position: absolute;
