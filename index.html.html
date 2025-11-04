@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barber Shop</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">
+  <img src="images/scissors.png" alt="logo">
+</div>
+
+    <nav class="nav">
+      <a href="#">Home</a>
+      <a href="#">History</a>
+      <a href="#">Service</a>
+      <a href="#">Gallery</a>
+    </nav>
+    <button class="appointment-btn">Appointment</button>
+  </header>
+
+  <!-- Hero Section (updated) -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>
+        <span class="highlight">Hairstyle</span> Reflects <br />
+        The Personality <br />
+        Inside You
+      </h1>
+      <p>
+        It is a long established fact that a reader will be distracted by the
+        readable content of a page when looking at.
+      </p>
+      <button class="get-started-btn">Get Started</button>
+    </div>
+
+    <div class="hero-image">
+      <img
+        src="./images/12646 1.png"
+        alt="Barber Illustration"
+      />
+    </div>
+  </section>
+
+  <!-- History Section -->
+  <section class="history fade-in">
+    <div class="history-img">
+      <img src="./images/13126 1.png" alt="History image">
+    </div>
+    <div class="history-text">
+      <h2>Our <span class="highlight">History</span></h2>
+      <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+      <button class="history-btn">Learn More</button>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services fade-in">
+    <h2>Services We <span class="highlight">Provide</span></h2>
+    <div class="service-cards">
+      <div class="card">
+       <img src="./images/Group (1).png" alt="History image">
+        <p>Keep you looking sharp and stylish with a professional haircut.</p>
+      </div>
+      <div class="card">
+        <img src="./images/Group 11.png" alt="History image">
+        <p>Keep your beard neat and well-groomed for a refined appearance.</p>
+      </div>
+      <div class="card">
+        <img src="./images/Group 12.png" alt="History image">
+        <p>Relax and rejuvenate your skin with our special facial treatment.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery fade-in">
+  <h2>Our <span class="highlight">Gallery</span></h2>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="./images/handsome-man-barbershop-shaving-beard_1303-26259.png" alt="Gallery 1">
+    </div>
+    <div class="gallery-item">
+      <img src="./images/handsome-man-barbershop-shaving-beard_1303-26257.png" alt="Gallery 2">
+    </div>
+    <div class="gallery-item">
+      <img src="./images/handsome-man-barbershop-shaving-beard_1303-26258.png" alt="Gallery 3">
+    </div>
+    <div class="gallery-item">
+      <img src="./images/handsome-man-shaving-beard-barbershop_1303-26261.png" alt="Gallery 4">
+    </div>
+    <div class="gallery-item">
+      <img src="./images/young-man-barbershop-trimming-hair_1303-26253.png" alt="Gallery 5">
+    </div>
+    <div class="gallery-item">
+      <img src="./images/young-man-barbershop-trimming-hair_1303-26256.png" alt="Gallery 6">
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="footer fade-in">
+    <div class="footer-logo"><img src="images/scissors.png" alt="logo"></div>
+    <p>It is a long established fact that a reader will be distracted by readable content.</p>
+    <div class="socials">
+      <a href="#"><img src="./images/Group 13.png" alt="logo"></a>
+      <a href="#"><img src="./images/Group 14.png" alt="logo"></a>
+      <a href="#"><img src="./images/Group 15.png" alt="logo"></a>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('show');
+      });
+    });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
